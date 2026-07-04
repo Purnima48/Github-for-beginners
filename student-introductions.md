@@ -14,14 +14,14 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 ---
 
-<!-- Add your introduction below this line -->
+  
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+### [Purnima]
+- **GitHub Username:** Purnima48
+- **Location:SLTC Campus
+- **Background: 
+- **Learning Goals:Master github
+- **Fun Fact:... 
+- **Date Added:04/07/2026
 
 
